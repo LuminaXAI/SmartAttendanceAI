@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.dpapi
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Local data, databases, biometric data and recordings
+data/
+*.db
+*.sqlite
+*.sqlite3
+face_templates/
+enrollments/
+recordings/
+captures/
+*.mp4
+*.avi
+*.mov
+
+# Model weights (download separately; verify each model's license)
+models/
+*.onnx
+*.task
+*.pt
+*.pth
+
+# Runtime output
+logs/
+outputs/
+reports/
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Database backups and SQLite sidecar files
+backups/
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3-shm
+*.sqlite3-wal
